@@ -2,6 +2,8 @@
 
 **Ron Cole / GOX**
 
+> **New here or picking up work?** Start at [`handover/README.md`](handover/README.md): the handover, runbook, and map of every Markdown file.
+
 GOX is a practical automation and delivery system for turning clearly scoped digital work into tested, documented outputs. This repository is the working portfolio: real code, delivery kits, operating agents, browser tooling, QA evidence, and revenue systems.
 
 ## Verified delivery capabilities
